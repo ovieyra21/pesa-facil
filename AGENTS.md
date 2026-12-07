@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Keep the sales landing in `src/components/landing.tsx` and contact configuration in `src/lib/site.ts`; the home route and standalone export share them to prevent divergent copy.
+- Keep landing styles in the marked section of `src/styles.css`; the export script embeds those styles and semantic tokens without runtime dependencies.
+- Keep pending contact details visibly unconfigured and block WhatsApp navigation until a real number is provided, so visitors are not sent to an invented recipient.
