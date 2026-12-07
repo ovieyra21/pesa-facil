@@ -1,4 +1,4 @@
-export const COMPANY = "PesaFácil Sistemas";
+export const COMPANY = "Kuadra";
 export const WHATSAPP_NUMBER = "524172123609";
 export const WHATSAPP_TEXT =
   "Hola, quiero información del sistema de punto de venta para carnicería.";

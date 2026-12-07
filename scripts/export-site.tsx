@@ -10,7 +10,7 @@ if (!landingCss) throw new Error("Missing landing styles");
 const styles = `:root{${root}\n--font-display:"Archivo Black",Impact,sans-serif;--font-sans:"Archivo",system-ui,sans-serif;}body{background:var(--background);color:var(--foreground);font-family:var(--font-sans)}${landingCss}`;
 const html = `<!DOCTYPE html>
 <!-- REEMPLAZAR ANTES DE PUBLICAR:
-  PesaFácil Sistemas / PesaFácil: nombre provisional de la empresa.
+  Kuadra: nombre de la empresa, ya confirmado.
   WhatsApp: ${WHATSAPP_NUMBER} (ya configurado).
   [NOMBRE DEL NEGOCIO], [CIUDAD], [CIFRA]: tres casos con resultados reales verificados.
   [NOMBRE]: nombre del propietario.
